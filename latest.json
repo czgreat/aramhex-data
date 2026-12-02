@@ -1,9 +1,57 @@
 {
- "bands": false,
+ "bands": true,
  "files": {
   "augments.json": {
    "sha256": "3d412dc4a3420432ff28c3439193f2c2f940b398ce5f08970ebfe3412b5da421",
    "size": 14908
+  },
+  "bands/casual/hero_augments.json": {
+   "sha256": "a7c58f7f4ae378f4cb3b54f62c7c98e6ac831daf1f60ae623eecd7398a81c1b8",
+   "size": 2457105
+  },
+  "bands/casual/hero_spells.json": {
+   "sha256": "f4d73e4cdd5c747ec084b136d9907081f71128c37a05475322874ea93773a2ac",
+   "size": 440551
+  },
+  "bands/casual/heroes.json": {
+   "sha256": "29c5e827713a282176dc5ea8d56519d5601c3fef1d8e4298ee924314da818ab6",
+   "size": 32110
+  },
+  "bands/high/hero_augments.json": {
+   "sha256": "e0a5c6f3252981e33f4604098b37c469e3c540513c703df2c2b62eeb7defde59",
+   "size": 2334329
+  },
+  "bands/high/hero_spells.json": {
+   "sha256": "684bf6e81052926b180bb71df955702123ef30787c2cac6f3a7f461943e08633",
+   "size": 276591
+  },
+  "bands/high/heroes.json": {
+   "sha256": "333fdc4e9bcfa57bac332dd1e1c6e4373533948ce49a9dcdc18bad0f5e9ca28d",
+   "size": 31863
+  },
+  "bands/mid/hero_augments.json": {
+   "sha256": "6453e3267a81037da725896d8383d68e8b5cb532200362fe822559ebedc069e4",
+   "size": 2433092
+  },
+  "bands/mid/hero_spells.json": {
+   "sha256": "f3a6fa3da70d254b45e4d1ca9cc5b6ec6e28409d697d692f607fae74f6c7f8fc",
+   "size": 385485
+  },
+  "bands/mid/heroes.json": {
+   "sha256": "35a67bdfe00d7d08f4ec176b12e956f0000b1ee28e9678195ee0a029280e0908",
+   "size": 32075
+  },
+  "bands/top/hero_augments.json": {
+   "sha256": "e0a5c6f3252981e33f4604098b37c469e3c540513c703df2c2b62eeb7defde59",
+   "size": 2334329
+  },
+  "bands/top/hero_spells.json": {
+   "sha256": "684bf6e81052926b180bb71df955702123ef30787c2cac6f3a7f461943e08633",
+   "size": 276591
+  },
+  "bands/top/heroes.json": {
+   "sha256": "333fdc4e9bcfa57bac332dd1e1c6e4373533948ce49a9dcdc18bad0f5e9ca28d",
+   "size": 31863
   },
   "core_builds.json": {
    "sha256": "2df35d156fa9e807b850b0763e85eec50056cb155091a99a830a4290df3b98b1",
@@ -54,8 +102,8 @@
    "size": 69831
   },
   "meta.json": {
-   "sha256": "a7d4decb8834b565af4921d526e3d7d625ec2b7963e1218b147d421851d73367",
-   "size": 6975
+   "sha256": "886ad573b10c50abab048f564c305284bfc5f9d1cbee393b6b6f8225ad74f5e9",
+   "size": 10017
   }
  },
  "matches": 35856464,
@@ -70,7 +118,7 @@
  "patch": "16.23",
  "path": "patches/16.23/normal",
  "schema_version": 1,
- "seq": 23,
+ "seq": 24,
  "snapshot_at": "2026-12-01T18:00:00+08:00",
  "window": {
   "end_exclusive": "2026-12-01T18:00:00+08:00",
