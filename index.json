@@ -1,11 +1,59 @@
 {
  "datasets": [
   {
-   "bands": false,
+   "bands": true,
    "files": {
     "augments.json": {
      "sha256": "3d412dc4a3420432ff28c3439193f2c2f940b398ce5f08970ebfe3412b5da421",
      "size": 14908
+    },
+    "bands/casual/hero_augments.json": {
+     "sha256": "a7c58f7f4ae378f4cb3b54f62c7c98e6ac831daf1f60ae623eecd7398a81c1b8",
+     "size": 2457105
+    },
+    "bands/casual/hero_spells.json": {
+     "sha256": "f4d73e4cdd5c747ec084b136d9907081f71128c37a05475322874ea93773a2ac",
+     "size": 440551
+    },
+    "bands/casual/heroes.json": {
+     "sha256": "29c5e827713a282176dc5ea8d56519d5601c3fef1d8e4298ee924314da818ab6",
+     "size": 32110
+    },
+    "bands/high/hero_augments.json": {
+     "sha256": "e0a5c6f3252981e33f4604098b37c469e3c540513c703df2c2b62eeb7defde59",
+     "size": 2334329
+    },
+    "bands/high/hero_spells.json": {
+     "sha256": "684bf6e81052926b180bb71df955702123ef30787c2cac6f3a7f461943e08633",
+     "size": 276591
+    },
+    "bands/high/heroes.json": {
+     "sha256": "333fdc4e9bcfa57bac332dd1e1c6e4373533948ce49a9dcdc18bad0f5e9ca28d",
+     "size": 31863
+    },
+    "bands/mid/hero_augments.json": {
+     "sha256": "6453e3267a81037da725896d8383d68e8b5cb532200362fe822559ebedc069e4",
+     "size": 2433092
+    },
+    "bands/mid/hero_spells.json": {
+     "sha256": "f3a6fa3da70d254b45e4d1ca9cc5b6ec6e28409d697d692f607fae74f6c7f8fc",
+     "size": 385485
+    },
+    "bands/mid/heroes.json": {
+     "sha256": "35a67bdfe00d7d08f4ec176b12e956f0000b1ee28e9678195ee0a029280e0908",
+     "size": 32075
+    },
+    "bands/top/hero_augments.json": {
+     "sha256": "e0a5c6f3252981e33f4604098b37c469e3c540513c703df2c2b62eeb7defde59",
+     "size": 2334329
+    },
+    "bands/top/hero_spells.json": {
+     "sha256": "684bf6e81052926b180bb71df955702123ef30787c2cac6f3a7f461943e08633",
+     "size": 276591
+    },
+    "bands/top/heroes.json": {
+     "sha256": "333fdc4e9bcfa57bac332dd1e1c6e4373533948ce49a9dcdc18bad0f5e9ca28d",
+     "size": 31863
     },
     "core_builds.json": {
      "sha256": "2df35d156fa9e807b850b0763e85eec50056cb155091a99a830a4290df3b98b1",
@@ -56,8 +104,8 @@
      "size": 69831
     },
     "meta.json": {
-     "sha256": "a7d4decb8834b565af4921d526e3d7d625ec2b7963e1218b147d421851d73367",
-     "size": 6975
+     "sha256": "886ad573b10c50abab048f564c305284bfc5f9d1cbee393b6b6f8225ad74f5e9",
+     "size": 10017
     }
    },
    "label": "16.23 版本 · 常规",
@@ -73,7 +121,7 @@
    "mode_rule": "常规规则。",
    "notes": [
     "统计 16.23 热修后的构建 16.23.840.6595，另有 35 局为旧构建 16.23.839.6851。对局北京时间 11 月 24 日 17:00 起开局，12 月 1 日 18:00 前结束。",
-    "本期胜率、常出装备和命运之武器仅提供全体统计。",
+    "英雄、海克斯和召唤师技能的胜率提供全体和娱乐、中分、前 5% 三档（按 11 月 29 日 15:00 的评分回溯分段）；常出装备和命运之武器只提供全体统计。",
     "三件套优先取前 5% 玩家的路线，前 5% 没有达标路线的英雄用全体；部分英雄的路线经复核后指定。佛耶戈的三件套取自外部统计，局数为按其拿取率估算。",
     "普通装备与三件套排除装备升级、合成、任务奖励、赠装及装甲冲击、亮出你的剑等强化的干扰。",
     "会改变出装的英雄专属干扰另行排除（只用于三件套和命运之武器）：卢锡安的珠光护手、珠光手镯、易损、大腕；德莱文、凯特琳的珠光护手、珠光手镯；卡莎的虚幻武器、小蜜蜂！！！；提莫的虚幻武器；特朗德尔的地形专家（只用于命运之武器）；嘉文四世的坦克引擎；布兰德的冰寒；杰斯的珠光护手。",
@@ -92,7 +140,7 @@
     "联盟五区"
    ],
    "schema_version": 1,
-   "seq": 23,
+   "seq": 24,
    "snapshot_at": "2026-12-01T18:00:00+08:00",
    "window": {
     "end_exclusive": "2026-12-01T18:00:00+08:00",
@@ -886,6 +934,6 @@
   }
  ],
  "latest": "patches/16.23/normal",
- "latest_seq": 23,
+ "latest_seq": 24,
  "schema_version": 1
 }
