@@ -1,1040 +1,1040 @@
 {
  "1": {
-  "games": 587397,
+  "games": 1100536,
   "low_sample": false,
-  "win_rate": 0.494994,
-  "wins": 290758
+  "win_rate": 0.493655,
+  "wins": 543285
  },
  "10": {
-  "games": 1820427,
+  "games": 3486267,
   "low_sample": false,
-  "win_rate": 0.552183,
-  "wins": 1005209
+  "win_rate": 0.551859,
+  "wins": 1923929
  },
  "101": {
-  "games": 1717829,
+  "games": 3237424,
   "low_sample": false,
-  "win_rate": 0.494715,
-  "wins": 849836
+  "win_rate": 0.49492,
+  "wins": 1602265
  },
  "102": {
-  "games": 890058,
+  "games": 1615856,
   "low_sample": false,
-  "win_rate": 0.514815,
-  "wins": 458215
+  "win_rate": 0.516042,
+  "wins": 833849
  },
  "103": {
-  "games": 1426155,
+  "games": 2798491,
   "low_sample": false,
-  "win_rate": 0.51801,
-  "wins": 738762
+  "win_rate": 0.516912,
+  "wins": 1446573
  },
  "104": {
-  "games": 1994372,
+  "games": 3806848,
   "low_sample": false,
-  "win_rate": 0.482863,
-  "wins": 963008
+  "win_rate": 0.482847,
+  "wins": 1838127
  },
  "105": {
-  "games": 2005104,
+  "games": 3858278,
   "low_sample": false,
-  "win_rate": 0.491729,
-  "wins": 985967
+  "win_rate": 0.491576,
+  "wins": 1896635
  },
  "106": {
-  "games": 1674479,
+  "games": 3267910,
   "low_sample": false,
-  "win_rate": 0.514277,
-  "wins": 861146
+  "win_rate": 0.514811,
+  "wins": 1682357
  },
  "107": {
-  "games": 1171353,
+  "games": 2248196,
   "low_sample": false,
-  "win_rate": 0.498535,
-  "wins": 583960
+  "win_rate": 0.498393,
+  "wins": 1120486
  },
  "11": {
-  "games": 2560088,
+  "games": 4862529,
   "low_sample": false,
-  "win_rate": 0.532227,
-  "wins": 1362548
+  "win_rate": 0.53236,
+  "wins": 2588616
  },
  "110": {
-  "games": 2354011,
+  "games": 4682190,
   "low_sample": false,
-  "win_rate": 0.46994,
-  "wins": 1106243
+  "win_rate": 0.469426,
+  "wins": 2197943
  },
  "111": {
-  "games": 1142160,
+  "games": 2185337,
   "low_sample": false,
-  "win_rate": 0.490945,
-  "wins": 560738
+  "win_rate": 0.490474,
+  "wins": 1071851
  },
  "112": {
-  "games": 1275684,
+  "games": 2386677,
   "low_sample": false,
-  "win_rate": 0.523615,
-  "wins": 667967
+  "win_rate": 0.523919,
+  "wins": 1250425
  },
  "113": {
-  "games": 609441,
+  "games": 1165373,
   "low_sample": false,
-  "win_rate": 0.470034,
-  "wins": 286458
+  "win_rate": 0.469471,
+  "wins": 547109
  },
  "114": {
-  "games": 1640890,
+  "games": 2987984,
   "low_sample": false,
-  "win_rate": 0.555046,
-  "wins": 910770
+  "win_rate": 0.557354,
+  "wins": 1665366
  },
  "115": {
-  "games": 1630244,
+  "games": 3244870,
   "low_sample": false,
-  "win_rate": 0.496937,
-  "wins": 810129
+  "win_rate": 0.495753,
+  "wins": 1608653
  },
  "117": {
-  "games": 522901,
+  "games": 982749,
   "low_sample": false,
-  "win_rate": 0.497356,
-  "wins": 260068
+  "win_rate": 0.497256,
+  "wins": 488678
  },
  "119": {
-  "games": 1762473,
+  "games": 3430952,
   "low_sample": false,
-  "win_rate": 0.507106,
-  "wins": 893761
+  "win_rate": 0.507137,
+  "wins": 1739962
  },
  "12": {
-  "games": 1302289,
+  "games": 2484195,
   "low_sample": false,
-  "win_rate": 0.5198,
-  "wins": 676930
+  "win_rate": 0.518787,
+  "wins": 1288767
  },
  "120": {
-  "games": 2334814,
+  "games": 4369138,
   "low_sample": false,
-  "win_rate": 0.488304,
-  "wins": 1140098
+  "win_rate": 0.488221,
+  "wins": 2133104
  },
  "121": {
-  "games": 1382148,
+  "games": 2634860,
   "low_sample": false,
-  "win_rate": 0.480803,
-  "wins": 664541
+  "win_rate": 0.481071,
+  "wins": 1267555
  },
  "122": {
-  "games": 1494566,
+  "games": 2883730,
   "low_sample": false,
-  "win_rate": 0.488382,
-  "wins": 729919
+  "win_rate": 0.488698,
+  "wins": 1409274
  },
  "126": {
-  "games": 2524308,
+  "games": 4733513,
   "low_sample": false,
-  "win_rate": 0.481668,
-  "wins": 1215879
+  "win_rate": 0.482887,
+  "wins": 2285752
  },
  "127": {
-  "games": 657744,
+  "games": 1351625,
   "low_sample": false,
-  "win_rate": 0.479091,
-  "wins": 315119
+  "win_rate": 0.475418,
+  "wins": 642587
  },
  "13": {
-  "games": 2892292,
+  "games": 5447277,
   "low_sample": false,
-  "win_rate": 0.524398,
-  "wins": 1516711
+  "win_rate": 0.524542,
+  "wins": 2857323
  },
  "131": {
-  "games": 822167,
+  "games": 1502507,
   "low_sample": false,
-  "win_rate": 0.457441,
-  "wins": 376093
+  "win_rate": 0.458996,
+  "wins": 689645
  },
  "133": {
-  "games": 430183,
+  "games": 816396,
   "low_sample": false,
-  "win_rate": 0.46145,
-  "wins": 198508
+  "win_rate": 0.461341,
+  "wins": 376637
  },
  "134": {
-  "games": 1267242,
+  "games": 2323679,
   "low_sample": false,
-  "win_rate": 0.502978,
-  "wins": 637395
+  "win_rate": 0.504753,
+  "wins": 1172885
  },
  "136": {
-  "games": 2845866,
+  "games": 5281915,
   "low_sample": false,
-  "win_rate": 0.515661,
-  "wins": 1467502
+  "win_rate": 0.515991,
+  "wins": 2725422
  },
  "14": {
-  "games": 947225,
+  "games": 1807913,
   "low_sample": false,
-  "win_rate": 0.477784,
-  "wins": 452569
+  "win_rate": 0.477564,
+  "wins": 863395
  },
  "141": {
-  "games": 1874966,
+  "games": 3437142,
   "low_sample": false,
-  "win_rate": 0.524094,
-  "wins": 982658
+  "win_rate": 0.524778,
+  "wins": 1803738
  },
  "142": {
-  "games": 668176,
+  "games": 1186411,
   "low_sample": false,
-  "win_rate": 0.469659,
-  "wins": 313815
+  "win_rate": 0.471567,
+  "wins": 559472
  },
  "143": {
-  "games": 1413507,
+  "games": 2657996,
   "low_sample": false,
-  "win_rate": 0.499614,
-  "wins": 706208
+  "win_rate": 0.500452,
+  "wins": 1330199
  },
  "145": {
-  "games": 3539340,
+  "games": 6741858,
   "low_sample": false,
-  "win_rate": 0.489526,
-  "wins": 1732600
+  "win_rate": 0.488989,
+  "wins": 3296696
  },
  "147": {
-  "games": 2143524,
+  "games": 4117107,
   "low_sample": false,
-  "win_rate": 0.518403,
-  "wins": 1111210
+  "win_rate": 0.518242,
+  "wins": 2133656
  },
  "15": {
-  "games": 1142672,
+  "games": 2298450,
   "low_sample": false,
-  "win_rate": 0.47639,
-  "wins": 544357
+  "win_rate": 0.474783,
+  "wins": 1091266
  },
  "150": {
-  "games": 810721,
+  "games": 1508332,
   "low_sample": false,
-  "win_rate": 0.452588,
-  "wins": 366923
+  "win_rate": 0.453339,
+  "wins": 683786
  },
  "154": {
-  "games": 382012,
+  "games": 731282,
   "low_sample": false,
-  "win_rate": 0.454062,
-  "wins": 173457
+  "win_rate": 0.454639,
+  "wins": 332469
  },
  "157": {
-  "games": 2609242,
+  "games": 4982511,
   "low_sample": false,
-  "win_rate": 0.596809,
-  "wins": 1557219
+  "win_rate": 0.597929,
+  "wins": 2979188
  },
  "16": {
-  "games": 1152004,
+  "games": 2216378,
   "low_sample": false,
-  "win_rate": 0.515916,
-  "wins": 594337
+  "win_rate": 0.516107,
+  "wins": 1143889
  },
  "161": {
-  "games": 1312381,
+  "games": 2488030,
   "low_sample": false,
-  "win_rate": 0.506084,
-  "wins": 664175
+  "win_rate": 0.505853,
+  "wins": 1258577
  },
  "163": {
-  "games": 846528,
+  "games": 1593232,
   "low_sample": false,
-  "win_rate": 0.493143,
-  "wins": 417459
+  "win_rate": 0.492134,
+  "wins": 784083
  },
  "164": {
-  "games": 490083,
+  "games": 968476,
   "low_sample": false,
-  "win_rate": 0.477623,
-  "wins": 234075
+  "win_rate": 0.475767,
+  "wins": 460769
  },
  "166": {
-  "games": 586984,
+  "games": 1222502,
   "low_sample": false,
-  "win_rate": 0.446268,
-  "wins": 261952
+  "win_rate": 0.444325,
+  "wins": 543188
  },
  "17": {
-  "games": 4181973,
+  "games": 7953217,
   "low_sample": false,
-  "win_rate": 0.541933,
-  "wins": 2266351
+  "win_rate": 0.541837,
+  "wins": 4309350
  },
  "18": {
-  "games": 1433496,
+  "games": 2712225,
   "low_sample": false,
-  "win_rate": 0.457957,
-  "wins": 656480
+  "win_rate": 0.458432,
+  "wins": 1243372
  },
  "19": {
-  "games": 508920,
+  "games": 1008503,
   "low_sample": false,
-  "win_rate": 0.477342,
-  "wins": 242929
+  "win_rate": 0.476779,
+  "wins": 480833
  },
  "2": {
-  "games": 442242,
+  "games": 822185,
   "low_sample": false,
-  "win_rate": 0.471936,
-  "wins": 208710
+  "win_rate": 0.471944,
+  "wins": 388025
  },
  "20": {
-  "games": 590815,
+  "games": 1126884,
   "low_sample": false,
-  "win_rate": 0.449129,
-  "wins": 265352
+  "win_rate": 0.449105,
+  "wins": 506089
  },
  "200": {
-  "games": 1130461,
+  "games": 2154546,
   "low_sample": false,
-  "win_rate": 0.550055,
-  "wins": 621816
+  "win_rate": 0.550531,
+  "wins": 1186144
  },
  "201": {
-  "games": 439226,
+  "games": 840431,
   "low_sample": false,
-  "win_rate": 0.46247,
-  "wins": 203129
+  "win_rate": 0.463228,
+  "wins": 389311
  },
  "202": {
-  "games": 2414612,
+  "games": 4524254,
   "low_sample": false,
-  "win_rate": 0.486219,
-  "wins": 1174031
+  "win_rate": 0.486727,
+  "wins": 2202075
  },
  "203": {
-  "games": 816593,
+  "games": 1532485,
   "low_sample": false,
-  "win_rate": 0.458178,
-  "wins": 374145
+  "win_rate": 0.459127,
+  "wins": 703606
  },
  "21": {
-  "games": 3835671,
+  "games": 7358155,
   "low_sample": false,
-  "win_rate": 0.50861,
-  "wins": 1950859
+  "win_rate": 0.50794,
+  "wins": 3737504
  },
  "22": {
-  "games": 4142994,
+  "games": 7874351,
   "low_sample": false,
-  "win_rate": 0.442604,
-  "wins": 1833707
+  "win_rate": 0.44234,
+  "wins": 3483143
  },
  "221": {
-  "games": 447173,
+  "games": 834466,
   "low_sample": false,
-  "win_rate": 0.462014,
-  "wins": 206600
+  "win_rate": 0.461645,
+  "wins": 385227
  },
  "222": {
-  "games": 1913691,
+  "games": 3583303,
   "low_sample": false,
-  "win_rate": 0.467035,
-  "wins": 893760
+  "win_rate": 0.465351,
+  "wins": 1667494
  },
  "223": {
-  "games": 3096279,
+  "games": 5851707,
   "low_sample": false,
-  "win_rate": 0.550981,
-  "wins": 1705991
+  "win_rate": 0.551733,
+  "wins": 3228581
  },
  "23": {
-  "games": 1897929,
+  "games": 3497752,
   "low_sample": false,
-  "win_rate": 0.502756,
-  "wins": 954196
+  "win_rate": 0.503528,
+  "wins": 1761216
  },
  "233": {
-  "games": 549402,
+  "games": 1025346,
   "low_sample": false,
-  "win_rate": 0.48755,
-  "wins": 267861
+  "win_rate": 0.487164,
+  "wins": 499512
  },
  "234": {
-  "games": 1181136,
+  "games": 2256603,
   "low_sample": false,
-  "win_rate": 0.535335,
-  "wins": 632303
+  "win_rate": 0.535781,
+  "wins": 1209044
  },
  "235": {
-  "games": 1929209,
+  "games": 3678729,
   "low_sample": false,
-  "win_rate": 0.473454,
-  "wins": 913391
+  "win_rate": 0.474233,
+  "wins": 1744576
  },
  "236": {
-  "games": 3109656,
+  "games": 5928225,
   "low_sample": false,
-  "win_rate": 0.518741,
-  "wins": 1613107
+  "win_rate": 0.519242,
+  "wins": 3078182
  },
  "238": {
-  "games": 2045195,
+  "games": 3912095,
   "low_sample": false,
-  "win_rate": 0.487764,
-  "wins": 997572
+  "win_rate": 0.48736,
+  "wins": 1906598
  },
  "24": {
-  "games": 1346628,
+  "games": 2515638,
   "low_sample": false,
-  "win_rate": 0.495101,
-  "wins": 666717
+  "win_rate": 0.494675,
+  "wins": 1244424
  },
  "240": {
-  "games": 161424,
+  "games": 344051,
   "low_sample": false,
-  "win_rate": 0.500062,
-  "wins": 80722
+  "win_rate": 0.496043,
+  "wins": 170664
  },
  "245": {
-  "games": 2174097,
+  "games": 4155538,
   "low_sample": false,
-  "win_rate": 0.537942,
-  "wins": 1169539
+  "win_rate": 0.538876,
+  "wins": 2239320
  },
  "246": {
-  "games": 834463,
+  "games": 1560079,
   "low_sample": false,
-  "win_rate": 0.474615,
-  "wins": 396049
+  "win_rate": 0.475051,
+  "wins": 741117
  },
  "25": {
-  "games": 2964983,
+  "games": 5521739,
   "low_sample": false,
-  "win_rate": 0.54547,
-  "wins": 1617309
+  "win_rate": 0.546023,
+  "wins": 3014994
  },
  "254": {
-  "games": 808041,
+  "games": 1532313,
   "low_sample": false,
-  "win_rate": 0.466416,
-  "wins": 376883
+  "win_rate": 0.467208,
+  "wins": 715909
  },
  "26": {
-  "games": 1293220,
+  "games": 2459143,
   "low_sample": false,
-  "win_rate": 0.531071,
-  "wins": 686791
+  "win_rate": 0.532,
+  "wins": 1308263
  },
  "266": {
-  "games": 1296660,
+  "games": 2475900,
   "low_sample": false,
-  "win_rate": 0.471508,
-  "wins": 611385
+  "win_rate": 0.471605,
+  "wins": 1167646
  },
  "267": {
-  "games": 548656,
+  "games": 1109425,
   "low_sample": false,
-  "win_rate": 0.506084,
-  "wins": 277666
+  "win_rate": 0.504091,
+  "wins": 559251
  },
  "268": {
-  "games": 801160,
+  "games": 1570690,
   "low_sample": false,
-  "win_rate": 0.469753,
-  "wins": 376347
+  "win_rate": 0.470926,
+  "wins": 739679
  },
  "27": {
-  "games": 1792547,
+  "games": 3389373,
   "low_sample": false,
-  "win_rate": 0.504344,
-  "wins": 904060
+  "win_rate": 0.503834,
+  "wins": 1707683
  },
  "28": {
-  "games": 227908,
+  "games": 404440,
   "low_sample": false,
-  "win_rate": 0.453121,
-  "wins": 103270
+  "win_rate": 0.456624,
+  "wins": 184677
  },
  "29": {
-  "games": 1805090,
+  "games": 3497785,
   "low_sample": false,
-  "win_rate": 0.458839,
-  "wins": 828245
+  "win_rate": 0.458915,
+  "wins": 1605185
  },
  "3": {
-  "games": 1213076,
+  "games": 2312184,
   "low_sample": false,
-  "win_rate": 0.520273,
-  "wins": 631131
+  "win_rate": 0.520181,
+  "wins": 1202754
  },
  "30": {
-  "games": 2925265,
+  "games": 5763836,
   "low_sample": false,
-  "win_rate": 0.45889,
-  "wins": 1342374
+  "win_rate": 0.457387,
+  "wins": 2636301
  },
  "31": {
-  "games": 1656387,
+  "games": 3258782,
   "low_sample": false,
-  "win_rate": 0.464919,
-  "wins": 770086
+  "win_rate": 0.464192,
+  "wins": 1512701
  },
  "32": {
-  "games": 946299,
+  "games": 1732747,
   "low_sample": false,
-  "win_rate": 0.471675,
-  "wins": 446346
+  "win_rate": 0.471597,
+  "wins": 817159
  },
  "33": {
-  "games": 325507,
+  "games": 613692,
   "low_sample": false,
-  "win_rate": 0.440233,
-  "wins": 143299
+  "win_rate": 0.439282,
+  "wins": 269584
  },
  "34": {
-  "games": 625615,
+  "games": 1185327,
   "low_sample": false,
-  "win_rate": 0.450569,
-  "wins": 281883
+  "win_rate": 0.450345,
+  "wins": 533806
  },
  "35": {
-  "games": 2412359,
+  "games": 4606615,
   "low_sample": false,
-  "win_rate": 0.491201,
-  "wins": 1184954
+  "win_rate": 0.490672,
+  "wins": 2260336
  },
  "350": {
-  "games": 1042318,
+  "games": 2014301,
   "low_sample": false,
-  "win_rate": 0.532838,
-  "wins": 555387
+  "win_rate": 0.533521,
+  "wins": 1074671
  },
  "36": {
-  "games": 1727638,
+  "games": 3272782,
   "low_sample": false,
-  "win_rate": 0.506804,
-  "wins": 875573
+  "win_rate": 0.507116,
+  "wins": 1659680
  },
  "360": {
-  "games": 804120,
+  "games": 1519811,
   "low_sample": false,
-  "win_rate": 0.440319,
-  "wins": 354069
+  "win_rate": 0.440038,
+  "wins": 668775
  },
  "37": {
-  "games": 1473131,
+  "games": 2813932,
   "low_sample": false,
-  "win_rate": 0.545004,
-  "wins": 802862
+  "win_rate": 0.546231,
+  "wins": 1537056
  },
  "38": {
-  "games": 853770,
+  "games": 1617639,
   "low_sample": false,
-  "win_rate": 0.508721,
-  "wins": 434331
+  "win_rate": 0.507823,
+  "wins": 821475
  },
  "39": {
-  "games": 817515,
+  "games": 1529877,
   "low_sample": false,
-  "win_rate": 0.491004,
-  "wins": 401403
+  "win_rate": 0.492168,
+  "wins": 752956
  },
  "4": {
-  "games": 3112861,
+  "games": 5838808,
   "low_sample": false,
-  "win_rate": 0.567898,
-  "wins": 1767787
+  "win_rate": 0.568794,
+  "wins": 3321078
  },
  "40": {
-  "games": 681430,
+  "games": 1317901,
   "low_sample": false,
-  "win_rate": 0.542939,
-  "wins": 369975
+  "win_rate": 0.542811,
+  "wins": 715371
  },
  "41": {
-  "games": 2314401,
+  "games": 4465515,
   "low_sample": false,
-  "win_rate": 0.487281,
-  "wins": 1127763
+  "win_rate": 0.486601,
+  "wins": 2172925
  },
  "412": {
-  "games": 1550337,
+  "games": 2889723,
   "low_sample": false,
-  "win_rate": 0.499595,
-  "wins": 774541
+  "win_rate": 0.500169,
+  "wins": 1445350
  },
  "42": {
-  "games": 1696832,
+  "games": 3258465,
   "low_sample": false,
-  "win_rate": 0.493224,
-  "wins": 836919
+  "win_rate": 0.493447,
+  "wins": 1607881
  },
  "420": {
-  "games": 639032,
+  "games": 1176400,
   "low_sample": false,
-  "win_rate": 0.463269,
-  "wins": 296044
+  "win_rate": 0.463395,
+  "wins": 545138
  },
  "421": {
-  "games": 180525,
+  "games": 363466,
   "low_sample": false,
-  "win_rate": 0.484564,
-  "wins": 87476
+  "win_rate": 0.483506,
+  "wins": 175738
  },
  "427": {
-  "games": 244913,
+  "games": 477243,
   "low_sample": false,
-  "win_rate": 0.531528,
-  "wins": 130178
+  "win_rate": 0.532551,
+  "wins": 254156
  },
  "429": {
-  "games": 652167,
+  "games": 1219316,
   "low_sample": false,
-  "win_rate": 0.485385,
-  "wins": 316552
+  "win_rate": 0.485206,
+  "wins": 591620
  },
  "43": {
-  "games": 1037089,
+  "games": 1964241,
   "low_sample": false,
-  "win_rate": 0.494538,
-  "wins": 512880
+  "win_rate": 0.495083,
+  "wins": 972462
  },
  "432": {
-  "games": 284830,
+  "games": 551075,
   "low_sample": false,
-  "win_rate": 0.473637,
-  "wins": 134906
+  "win_rate": 0.473661,
+  "wins": 261023
  },
  "44": {
-  "games": 244838,
+  "games": 475544,
   "low_sample": false,
-  "win_rate": 0.516921,
-  "wins": 126562
+  "win_rate": 0.516158,
+  "wins": 245456
  },
  "45": {
-  "games": 1871150,
+  "games": 3575393,
   "low_sample": false,
-  "win_rate": 0.497326,
-  "wins": 930571
+  "win_rate": 0.497182,
+  "wins": 1777620
  },
  "48": {
-  "games": 2515420,
+  "games": 4994441,
   "low_sample": false,
-  "win_rate": 0.509281,
-  "wins": 1281055
+  "win_rate": 0.50893,
+  "wins": 2541823
  },
  "497": {
-  "games": 262317,
+  "games": 491689,
   "low_sample": false,
-  "win_rate": 0.478189,
-  "wins": 125437
+  "win_rate": 0.477255,
+  "wins": 234661
  },
  "498": {
-  "games": 942233,
+  "games": 1764702,
   "low_sample": false,
-  "win_rate": 0.477257,
-  "wins": 449687
+  "win_rate": 0.477227,
+  "wins": 842163
  },
  "5": {
-  "games": 2289914,
+  "games": 4415612,
   "low_sample": false,
-  "win_rate": 0.554609,
-  "wins": 1270008
+  "win_rate": 0.554354,
+  "wins": 2447812
  },
  "50": {
-  "games": 2579737,
+  "games": 4922435,
   "low_sample": false,
-  "win_rate": 0.490183,
-  "wins": 1264544
+  "win_rate": 0.489851,
+  "wins": 2411258
  },
  "51": {
-  "games": 2783260,
+  "games": 5309718,
   "low_sample": false,
-  "win_rate": 0.474136,
-  "wins": 1319644
+  "win_rate": 0.474154,
+  "wins": 2517626
  },
  "516": {
-  "games": 708939,
+  "games": 1431309,
   "low_sample": false,
-  "win_rate": 0.462848,
-  "wins": 328131
+  "win_rate": 0.46232,
+  "wins": 661723
  },
  "517": {
-  "games": 2297881,
+  "games": 4365543,
   "low_sample": false,
-  "win_rate": 0.486317,
-  "wins": 1117498
+  "win_rate": 0.487226,
+  "wins": 2127007
  },
  "518": {
-  "games": 668112,
+  "games": 1188862,
   "low_sample": false,
-  "win_rate": 0.454045,
-  "wins": 303353
+  "win_rate": 0.454915,
+  "wins": 540831
  },
  "523": {
-  "games": 710012,
+  "games": 1329537,
   "low_sample": false,
-  "win_rate": 0.471551,
-  "wins": 334807
+  "win_rate": 0.471618,
+  "wins": 627033
  },
  "526": {
-  "games": 648731,
+  "games": 1247638,
   "low_sample": false,
-  "win_rate": 0.523866,
-  "wins": 339848
+  "win_rate": 0.52327,
+  "wins": 652852
  },
  "53": {
-  "games": 1763067,
+  "games": 3337703,
   "low_sample": false,
-  "win_rate": 0.468946,
-  "wins": 826784
+  "win_rate": 0.468355,
+  "wins": 1563229
  },
  "54": {
-  "games": 2240176,
+  "games": 4249029,
   "low_sample": false,
-  "win_rate": 0.460692,
-  "wins": 1032031
+  "win_rate": 0.460424,
+  "wins": 1956354
  },
  "55": {
-  "games": 2202797,
+  "games": 4222112,
   "low_sample": false,
-  "win_rate": 0.494447,
-  "wins": 1089166
+  "win_rate": 0.494653,
+  "wins": 2088479
  },
  "555": {
-  "games": 1358795,
+  "games": 2545718,
   "low_sample": false,
-  "win_rate": 0.477818,
-  "wins": 649257
+  "win_rate": 0.477018,
+  "wins": 1214354
  },
  "56": {
-  "games": 849942,
+  "games": 1705662,
   "low_sample": false,
-  "win_rate": 0.477889,
-  "wins": 406178
+  "win_rate": 0.47754,
+  "wins": 814521
  },
  "57": {
-  "games": 1938755,
+  "games": 3867930,
   "low_sample": false,
-  "win_rate": 0.49325,
-  "wins": 956290
+  "win_rate": 0.492033,
+  "wins": 1903151
  },
  "58": {
-  "games": 972875,
+  "games": 1873380,
   "low_sample": false,
-  "win_rate": 0.451635,
-  "wins": 439384
+  "win_rate": 0.45123,
+  "wins": 845325
  },
  "59": {
-  "games": 2046646,
+  "games": 3875290,
   "low_sample": false,
-  "win_rate": 0.447929,
-  "wins": 916752
+  "win_rate": 0.447336,
+  "wins": 1733557
  },
  "6": {
-  "games": 596934,
+  "games": 1092897,
   "low_sample": false,
-  "win_rate": 0.445136,
-  "wins": 265717
+  "win_rate": 0.445894,
+  "wins": 487316
  },
  "60": {
-  "games": 299858,
+  "games": 548608,
   "low_sample": false,
-  "win_rate": 0.470379,
-  "wins": 141047
+  "win_rate": 0.471154,
+  "wins": 258479
  },
  "61": {
-  "games": 898022,
+  "games": 1662001,
   "low_sample": false,
-  "win_rate": 0.485105,
-  "wins": 435635
+  "win_rate": 0.485316,
+  "wins": 806596
  },
  "62": {
-  "games": 1283734,
+  "games": 2458783,
   "low_sample": false,
-  "win_rate": 0.488684,
-  "wins": 627340
+  "win_rate": 0.48831,
+  "wins": 1200648
  },
  "63": {
-  "games": 3122567,
+  "games": 5902607,
   "low_sample": false,
-  "win_rate": 0.499744,
-  "wins": 1560485
+  "win_rate": 0.500239,
+  "wins": 2952713
  },
  "64": {
-  "games": 1524005,
+  "games": 2922954,
   "low_sample": false,
-  "win_rate": 0.452796,
-  "wins": 690063
+  "win_rate": 0.452683,
+  "wins": 1323172
  },
  "67": {
-  "games": 2367388,
+  "games": 4474998,
   "low_sample": false,
-  "win_rate": 0.505871,
-  "wins": 1197592
+  "win_rate": 0.50644,
+  "wins": 2266317
  },
  "68": {
-  "games": 1392906,
+  "games": 2623613,
   "low_sample": false,
-  "win_rate": 0.488118,
-  "wins": 679902
+  "win_rate": 0.488369,
+  "wins": 1281291
  },
  "69": {
-  "games": 614264,
+  "games": 1131704,
   "low_sample": false,
-  "win_rate": 0.460496,
-  "wins": 282866
+  "win_rate": 0.46002,
+  "wins": 520606
  },
  "7": {
-  "games": 708814,
+  "games": 1330220,
   "low_sample": false,
-  "win_rate": 0.42968,
-  "wins": 304563
+  "win_rate": 0.429654,
+  "wins": 571534
  },
  "711": {
-  "games": 541187,
+  "games": 959318,
   "low_sample": false,
-  "win_rate": 0.489106,
-  "wins": 264698
+  "win_rate": 0.490717,
+  "wins": 470754
  },
  "72": {
-  "games": 550694,
+  "games": 1082663,
   "low_sample": false,
-  "win_rate": 0.464488,
-  "wins": 255791
+  "win_rate": 0.46412,
+  "wins": 502486
  },
  "74": {
-  "games": 875608,
+  "games": 1660766,
   "low_sample": false,
-  "win_rate": 0.501906,
-  "wins": 439473
+  "win_rate": 0.502369,
+  "wins": 834317
  },
  "75": {
-  "games": 1090935,
+  "games": 2084400,
   "low_sample": false,
-  "win_rate": 0.493779,
-  "wins": 538681
+  "win_rate": 0.493052,
+  "wins": 1027718
  },
  "76": {
-  "games": 1830200,
+  "games": 3486246,
   "low_sample": false,
-  "win_rate": 0.474008,
-  "wins": 867529
+  "win_rate": 0.473912,
+  "wins": 1652175
  },
  "77": {
-  "games": 1121081,
+  "games": 2119369,
   "low_sample": false,
-  "win_rate": 0.471493,
-  "wins": 528582
+  "win_rate": 0.470979,
+  "wins": 998179
  },
  "777": {
-  "games": 2058798,
+  "games": 3904938,
   "low_sample": false,
-  "win_rate": 0.539253,
-  "wins": 1110212
+  "win_rate": 0.54029,
+  "wins": 2109800
  },
  "78": {
-  "games": 656308,
+  "games": 1278583,
   "low_sample": false,
-  "win_rate": 0.507225,
-  "wins": 332896
+  "win_rate": 0.507361,
+  "wins": 648703
  },
  "79": {
-  "games": 1285016,
+  "games": 2383809,
   "low_sample": false,
-  "win_rate": 0.48141,
-  "wins": 618620
+  "win_rate": 0.482282,
+  "wins": 1149667
  },
  "799": {
-  "games": 1017891,
+  "games": 1933049,
   "low_sample": false,
-  "win_rate": 0.531493,
-  "wins": 541002
+  "win_rate": 0.532182,
+  "wins": 1028733
  },
  "8": {
-  "games": 1770836,
+  "games": 3371858,
   "low_sample": false,
-  "win_rate": 0.474971,
-  "wins": 841096
+  "win_rate": 0.474884,
+  "wins": 1601242
  },
  "80": {
-  "games": 1392979,
+  "games": 2650021,
   "low_sample": false,
-  "win_rate": 0.50165,
-  "wins": 698788
+  "win_rate": 0.501951,
+  "wins": 1330181
  },
  "800": {
-  "games": 1712528,
+  "games": 3226082,
   "low_sample": false,
-  "win_rate": 0.493326,
-  "wins": 844834
+  "win_rate": 0.493401,
+  "wins": 1591753
  },
  "804": {
-  "games": 1221368,
+  "games": 2273345,
   "low_sample": false,
-  "win_rate": 0.489884,
-  "wins": 598329
+  "win_rate": 0.490162,
+  "wins": 1114307
  },
  "805": {
-  "games": 849106,
+  "games": 1578525,
   "low_sample": false,
-  "win_rate": 0.452378,
-  "wins": 384117
+  "win_rate": 0.452002,
+  "wins": 713497
  },
  "81": {
-  "games": 3319191,
+  "games": 6403650,
   "low_sample": false,
-  "win_rate": 0.460052,
-  "wins": 1527002
+  "win_rate": 0.458473,
+  "wins": 2935899
  },
  "82": {
-  "games": 1742020,
+  "games": 3178307,
   "low_sample": false,
-  "win_rate": 0.45278,
-  "wins": 788751
+  "win_rate": 0.453431,
+  "wins": 1441144
  },
  "83": {
-  "games": 152730,
+  "games": 291315,
   "low_sample": false,
-  "win_rate": 0.452904,
-  "wins": 69172
+  "win_rate": 0.453248,
+  "wins": 132038
  },
  "84": {
-  "games": 749829,
+  "games": 1356598,
   "low_sample": false,
-  "win_rate": 0.431433,
-  "wins": 323501
+  "win_rate": 0.431561,
+  "wins": 585455
  },
  "85": {
-  "games": 515756,
+  "games": 959524,
   "low_sample": false,
-  "win_rate": 0.441666,
-  "wins": 227792
+  "win_rate": 0.441548,
+  "wins": 423676
  },
  "86": {
-  "games": 1394175,
+  "games": 2646928,
   "low_sample": false,
-  "win_rate": 0.446624,
-  "wins": 622672
+  "win_rate": 0.446701,
+  "wins": 1182385
  },
  "875": {
-  "games": 2379896,
+  "games": 4530823,
   "low_sample": false,
-  "win_rate": 0.501919,
-  "wins": 1194515
+  "win_rate": 0.502083,
+  "wins": 2274850
  },
  "876": {
-  "games": 2183535,
+  "games": 4152737,
   "low_sample": false,
-  "win_rate": 0.536866,
-  "wins": 1172266
+  "win_rate": 0.536734,
+  "wins": 2228914
  },
  "887": {
-  "games": 1239568,
+  "games": 2448475,
   "low_sample": false,
-  "win_rate": 0.543706,
-  "wins": 673960
+  "win_rate": 0.543113,
+  "wins": 1329798
  },
  "888": {
-  "games": 592918,
+  "games": 1150149,
   "low_sample": false,
-  "win_rate": 0.507379,
-  "wins": 300834
+  "win_rate": 0.50693,
+  "wins": 583045
  },
  "89": {
-  "games": 841559,
+  "games": 1680488,
   "low_sample": false,
-  "win_rate": 0.485178,
-  "wins": 408306
+  "win_rate": 0.483984,
+  "wins": 813329
  },
  "893": {
-  "games": 1435859,
+  "games": 2568796,
   "low_sample": false,
-  "win_rate": 0.500161,
-  "wins": 718161
+  "win_rate": 0.501322,
+  "wins": 1287794
  },
  "895": {
-  "games": 281662,
+  "games": 484252,
   "low_sample": false,
-  "win_rate": 0.506717,
-  "wins": 142723
+  "win_rate": 0.509049,
+  "wins": 246508
  },
  "897": {
-  "games": 398541,
+  "games": 741413,
   "low_sample": false,
-  "win_rate": 0.425826,
-  "wins": 169709
+  "win_rate": 0.424744,
+  "wins": 314911
  },
  "9": {
-  "games": 908536,
+  "games": 1706246,
   "low_sample": false,
-  "win_rate": 0.468224,
-  "wins": 425398
+  "win_rate": 0.467385,
+  "wins": 797474
  },
  "90": {
-  "games": 1575487,
+  "games": 2977757,
   "low_sample": false,
-  "win_rate": 0.514007,
-  "wins": 809812
+  "win_rate": 0.51394,
+  "wins": 1530388
  },
  "901": {
-  "games": 2732206,
+  "games": 5025371,
   "low_sample": false,
-  "win_rate": 0.49669,
-  "wins": 1357060
+  "win_rate": 0.497503,
+  "wins": 2500136
  },
  "902": {
-  "games": 610372,
+  "games": 1167330,
   "low_sample": false,
-  "win_rate": 0.51504,
-  "wins": 314366
+  "win_rate": 0.514294,
+  "wins": 600351
  },
  "904": {
-  "games": 730066,
+  "games": 1346135,
   "low_sample": false,
-  "win_rate": 0.522334,
-  "wins": 381338
+  "win_rate": 0.522723,
+  "wins": 703656
  },
  "91": {
-  "games": 1115303,
+  "games": 2156992,
   "low_sample": false,
-  "win_rate": 0.485537,
-  "wins": 541521
+  "win_rate": 0.484991,
+  "wins": 1046121
  },
  "910": {
-  "games": 1197629,
+  "games": 2286664,
   "low_sample": false,
-  "win_rate": 0.525729,
-  "wins": 629628
+  "win_rate": 0.52517,
+  "wins": 1200888
  },
  "92": {
-  "games": 690383,
+  "games": 1417327,
   "low_sample": false,
-  "win_rate": 0.482309,
-  "wins": 332978
+  "win_rate": 0.481384,
+  "wins": 682278
  },
  "950": {
-  "games": 819527,
+  "games": 1561884,
   "low_sample": false,
-  "win_rate": 0.446063,
-  "wins": 365561
+  "win_rate": 0.446198,
+  "wins": 696910
  },
  "96": {
-  "games": 1229139,
+  "games": 2326140,
   "low_sample": false,
-  "win_rate": 0.479083,
-  "wins": 588859
+  "win_rate": 0.478577,
+  "wins": 1113237
  },
  "98": {
-  "games": 814039,
+  "games": 1513871,
   "low_sample": false,
-  "win_rate": 0.498732,
-  "wins": 405987
+  "win_rate": 0.499731,
+  "wins": 756528
  },
  "99": {
-  "games": 1729659,
+  "games": 3206154,
   "low_sample": false,
-  "win_rate": 0.488559,
-  "wins": 845040
+  "win_rate": 0.489142,
+  "wins": 1568263
  }
 }
