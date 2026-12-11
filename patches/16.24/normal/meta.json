@@ -1,0 +1,242 @@
+{
+ "augment_exposure": "对局结束时持有；同一玩家六个槽位去重，任意槽位持有即计入",
+ "builds": [
+  "16.24.845.8005"
+ ],
+ "components": {
+  "augments": "same-window",
+  "core": {
+   "file": "core_builds.json",
+   "reused_from": {
+    "builds": [
+     "16.23.840.6595",
+     "16.23.843.7614",
+     "16.23.839.6851"
+    ],
+    "end_exclusive": "2026-12-08T08:00:00+08:00",
+    "patch": "16.23",
+    "seq": 25
+   },
+   "updated_this_release": false
+  },
+  "destiny": {
+   "baseline": "same hero all valid >=240s",
+   "builds": [
+    "16.23.840.6595",
+    "16.23.843.7614",
+    "16.23.839.6851"
+   ],
+   "end_exclusive": "2026-12-08T08:00:00+08:00",
+   "excluded_coexisting_augment_ids": [
+    1134,
+    1152,
+    1154,
+    1156,
+    1317,
+    1318,
+    1319,
+    1320,
+    1336,
+    1337,
+    1338,
+    1340,
+    1343,
+    1361,
+    1379,
+    1411,
+    1996,
+    2140,
+    2141,
+    2143,
+    2157,
+    3049,
+    3150,
+    7001,
+    7007,
+    7009
+   ],
+   "file": "hero_augment_items.json",
+   "format": "item_list",
+   "minimum_duration_s": 300,
+   "minimum_games": 1000,
+   "minimum_share": 0.02,
+   "ranking": "per-hero curated eligible items (max 3, sorted by win rate); raw win rate and delta vs the hero overall record",
+   "record": "first legendary_items record",
+   "reused_from": {
+    "builds": [
+     "16.23.840.6595",
+     "16.23.843.7614",
+     "16.23.839.6851"
+    ],
+    "end_exclusive": "2026-12-08T08:00:00+08:00",
+    "patch": "16.23",
+    "seq": 25
+   },
+   "share_denominator": "all Destiny holders in the selected hero or style",
+   "smoothing": false,
+   "style_labels": "per item, not displayed",
+   "updated_this_release": false
+  },
+  "equipment_holdings": {
+   "files": [
+    "equipment_heroes.json",
+    "equipment_recommendation_heroes.json",
+    "hero_item_holdings.json",
+    "hero_item_recommendations.json",
+    "hero_items.json",
+    "hero_items_raw.json",
+    "item_metadata.json"
+   ],
+   "reused_from": {
+    "builds": [
+     "16.23.840.6595",
+     "16.23.843.7614",
+     "16.23.839.6851"
+    ],
+    "end_exclusive": "2026-12-08T08:00:00+08:00",
+    "patch": "16.23",
+    "seq": 25
+   },
+   "updated_this_release": false
+  },
+  "heroes": "same-window",
+  "summoner_spells": "same-window"
+ },
+ "equipment": {
+  "bands": [
+   "all"
+  ],
+  "core_table": "core_builds.json",
+  "denominator": "equipment_heroes.json",
+  "excluded_augment_ids": [
+   1134,
+   1152,
+   1154,
+   1156,
+   1317,
+   1318,
+   1319,
+   1320,
+   1336,
+   1337,
+   1338,
+   1340,
+   1343,
+   1361,
+   1379,
+   1411,
+   1996,
+   2140,
+   2141,
+   2143,
+   2157,
+   3049,
+   3081,
+   3150,
+   7001,
+   7007,
+   7009
+  ],
+  "exclusion_unit": "only the participant holding any excluded augment in final six slots",
+  "minimum_duration_s": 300,
+  "raw_ids_preserved": true,
+  "recommendation_denominator": "equipment_recommendation_heroes.json",
+  "recommendation_participations": 456526106,
+  "recommendation_table": "hero_item_recommendations.json",
+  "reused_from": {
+   "builds": [
+    "16.23.840.6595",
+    "16.23.843.7614",
+    "16.23.839.6851"
+   ],
+   "end_exclusive": "2026-12-08T08:00:00+08:00",
+   "patch": "16.23",
+   "seq": 25
+  },
+  "tables": {
+   "hero_item_holdings.json": "全部装备（原始ID）",
+   "hero_items.json": "排除装备干扰后的普通成装统计",
+   "hero_items_raw.json": "原口径成装持有审计"
+  },
+  "updated_this_release": false,
+  "valid_matches": 68065135
+ },
+ "excluded_augments": {
+  "1337": "任务完成后替换成其他强化，结算持有有偏差",
+  "3176": "五杀摇滚通用记录标记，不是常规可选强化"
+ },
+ "files": {
+  "augments.json": "51c487b33dda8e59954720df759a968465291a90149a1f898fe99ac88e111a78",
+  "core_builds.json": "630051beb7ee4fd4296d9601cbcf34a8adf7513d05338205ef7590a3b4c0d9e1",
+  "equipment_heroes.json": "105cda8bc2c2afd7f4dc716348d8d616ca0cb9d76f95b8808266ae0ae51ef72a",
+  "equipment_recommendation_heroes.json": "7dc481843eb065789ad7638907671f92f8ea2e4c848245e33251f187d7aa7adc",
+  "hero_augment_items.json": "076d0239a25221b81298a5a6225f34c477b00ac220d497b1e289c11e7df09342",
+  "hero_augments.csv": "38060433646fc241ce08f89fe3d1c1bd8701620ee60a87d2dd2f6f2fd827df5d",
+  "hero_augments.json": "eb7f60947af3a2098cece8abee9bea6c57a8a43077d62fd68a70e46628da9cf0",
+  "hero_item_holdings.json": "6f41f23efa92088f608c1316ceb7af5b39b07084d6378026941550e8708d5e2b",
+  "hero_item_recommendations.json": "21661db6c5faca5709a1ebf1cec8f57bd7fca76783fb8919fb700cf037f9be87",
+  "hero_items.json": "21661db6c5faca5709a1ebf1cec8f57bd7fca76783fb8919fb700cf037f9be87",
+  "hero_items_raw.json": "3bf13985d94157dc17badf70ef8d4cb48c4a8a6b3cafabb0046e71eae4c34f0f",
+  "hero_spells.json": "5b3f5bc7660558486e27f4acfba480f8079df2720a3f44cb590a43b45486ece7",
+  "heroes.csv": "9053b665abafccc0f1a9a2d7d7fd5b654e1d08220aa4f57d6da460090a902d62",
+  "heroes.json": "9c5f03eb49005975915c49d659b7f1bba473c9042202979283bdc830e647511e",
+  "item_metadata.json": "fabb404c1cf2dfffe0f61c78b98f48be1924bd1bfdabf5fb7a7d1d0dc7f93795"
+ },
+ "hero_participations": 47697610,
+ "heroes": 173,
+ "label": "16.24 版本 · 常规",
+ "license": "CC BY-NC 4.0",
+ "limitations": [
+  "统计的是部分对局，不是全服数据。",
+  "对局时长240至14400秒、截止前正常结束（GameComplete）、非私人对局；10名不同真人、无电脑、两队各5人且队内胜负一致，共5胜5负；数据不全的对局不计。",
+  "海克斯按结算六槽持有、同人同ID去重；原始胜率与持有存在相关关系，不代表因果。",
+  "各区直接合并，不加权；少于3000人次标记low_sample，保留原始计数。",
+  "装备使用至少300秒的独立分母；结算六格同人同ID去重，保留原始升级ID。",
+  "命运之武器用首条传说装备作参考；每位英雄从达标装备中列出最多三件，显示胜率及与该英雄总体胜率之差。",
+  "命运之武器、三件套和常出装备沿用 16.23 版本数据，不是 16.24 的统计。"
+ ],
+ "low_sample_threshold": 3000,
+ "matches": {
+  "collected": 4964079,
+  "excluded": 194318,
+  "valid": 4769761,
+  "validity_rule": "对局时长240至14400秒、截止前正常结束（GameComplete）、非私人对局；10名不同真人、无电脑、两队各5人且队内胜负一致，共5胜5负；数据不全的对局不计"
+ },
+ "mode": "normal",
+ "mode_label": "常规",
+ "mode_rule": "常规规则。",
+ "notes": [
+  "统计 16.24 构建 16.24.845.8005。对局北京时间 12 月 10 日 05:28 起开局，12 月 11 日 09:00 前结束。",
+  "本期只有全体数据，不分段。",
+  "命运之武器、三件套和常出装备沿用 16.23 版本的统计（截至 2026 年 12 月 8 日 08:00），不是 16.24 的统计；下面关于装备的说明都指那一期。",
+  "三件套优先取前 5% 玩家的路线，前 5% 没有达标路线的英雄用全体；部分英雄的路线经复核后指定。佛耶戈的三件套取自外部统计，局数为按其拿取率估算。",
+  "普通装备与三件套排除装备升级、合成、任务奖励、赠装及装甲冲击、亮出你的剑等强化的干扰。",
+  "会改变出装的英雄专属干扰另行排除（只用于三件套和命运之武器）：卢锡安的珠光护手、珠光手镯、易损、大腕；德莱文、凯特琳的珠光护手、珠光手镯；卡莎的虚幻武器、小蜜蜂！！！；提莫的虚幻武器；特朗德尔的地形专家（只用于命运之武器）；嘉文四世的坦克引擎；布兰德的冰寒；杰斯的珠光护手。",
+  "命运之武器取首件传说装备参考。从至少 1,000 局且占该流派持有者至少 2% 的装备中（个别经核对的装备放宽到 1%），每位英雄列出最多三件，显示胜率及与该英雄总体胜率之差。",
+  "海克斯稀有度与 16.24 游戏资料核对一致。"
+ ],
+ "patch": "16.24",
+ "rarity_check": {
+  "checked_ids": 238,
+  "mismatches": 0,
+  "source": "16.24 CommunityDragon game data"
+ },
+ "regions": [
+  "联盟三区",
+  "联盟二区",
+  "艾欧尼亚",
+  "黑色玫瑰",
+  "联盟一区",
+  "联盟四区",
+  "联盟五区"
+ ],
+ "regions_combined": true,
+ "schema_version": 1,
+ "snapshot_at": "2026-12-11T09:00:00+08:00",
+ "window": {
+  "end_exclusive": "2026-12-11T09:00:00+08:00",
+  "periods": null,
+  "start": "2026-12-10T05:28:51.401000+08:00",
+  "time_field": "北京时间，以开局及结束时间限定。"
+ }
+}
