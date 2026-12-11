@@ -1,6 +1,108 @@
 {
  "datasets": [
   {
+   "bands": false,
+   "files": {
+    "augments.json": {
+     "sha256": "51c487b33dda8e59954720df759a968465291a90149a1f898fe99ac88e111a78",
+     "size": 14973
+    },
+    "core_builds.json": {
+     "sha256": "630051beb7ee4fd4296d9601cbcf34a8adf7513d05338205ef7590a3b4c0d9e1",
+     "size": 95293
+    },
+    "equipment_heroes.json": {
+     "sha256": "105cda8bc2c2afd7f4dc716348d8d616ca0cb9d76f95b8808266ae0ae51ef72a",
+     "size": 16970
+    },
+    "equipment_recommendation_heroes.json": {
+     "sha256": "7dc481843eb065789ad7638907671f92f8ea2e4c848245e33251f187d7aa7adc",
+     "size": 16922
+    },
+    "hero_augment_items.json": {
+     "sha256": "076d0239a25221b81298a5a6225f34c477b00ac220d497b1e289c11e7df09342",
+     "size": 155813
+    },
+    "hero_augments.json": {
+     "sha256": "eb7f60947af3a2098cece8abee9bea6c57a8a43077d62fd68a70e46628da9cf0",
+     "size": 2382886
+    },
+    "hero_item_holdings.json": {
+     "sha256": "6f41f23efa92088f608c1316ceb7af5b39b07084d6378026941550e8708d5e2b",
+     "size": 3293310
+    },
+    "hero_item_recommendations.json": {
+     "sha256": "21661db6c5faca5709a1ebf1cec8f57bd7fca76783fb8919fb700cf037f9be87",
+     "size": 1828615
+    },
+    "hero_items.json": {
+     "sha256": "21661db6c5faca5709a1ebf1cec8f57bd7fca76783fb8919fb700cf037f9be87",
+     "size": 1828615
+    },
+    "hero_items_raw.json": {
+     "sha256": "3bf13985d94157dc17badf70ef8d4cb48c4a8a6b3cafabb0046e71eae4c34f0f",
+     "size": 1942441
+    },
+    "hero_spells.json": {
+     "sha256": "5b3f5bc7660558486e27f4acfba480f8079df2720a3f44cb590a43b45486ece7",
+     "size": 397614
+    },
+    "heroes.json": {
+     "sha256": "9c5f03eb49005975915c49d659b7f1bba473c9042202979283bdc830e647511e",
+     "size": 31942
+    },
+    "item_metadata.json": {
+     "sha256": "fabb404c1cf2dfffe0f61c78b98f48be1924bd1bfdabf5fb7a7d1d0dc7f93795",
+     "size": 69831
+    },
+    "meta.json": {
+     "sha256": "b01e5df5355135b003d924ab6720a1865fcc740d5f39709339b1f22907a189c0",
+     "size": 8409
+    }
+   },
+   "label": "16.24 版本 · 常规",
+   "matches": 4769761,
+   "matches_detail": {
+    "collected": 4964079,
+    "excluded": 194318,
+    "valid": 4769761,
+    "validity_rule": "对局时长240至14400秒、截止前正常结束（GameComplete）、非私人对局；10名不同真人、无电脑、两队各5人且队内胜负一致，共5胜5负；数据不全的对局不计"
+   },
+   "mode": "normal",
+   "mode_label": "常规",
+   "mode_rule": "常规规则。",
+   "notes": [
+    "统计 16.24 构建 16.24.845.8005。对局北京时间 12 月 10 日 05:28 起开局，12 月 11 日 09:00 前结束。",
+    "本期只有全体数据，不分段。",
+    "命运之武器、三件套和常出装备沿用 16.23 版本的统计（截至 2026 年 12 月 8 日 08:00），不是 16.24 的统计；下面关于装备的说明都指那一期。",
+    "三件套优先取前 5% 玩家的路线，前 5% 没有达标路线的英雄用全体；部分英雄的路线经复核后指定。佛耶戈的三件套取自外部统计，局数为按其拿取率估算。",
+    "普通装备与三件套排除装备升级、合成、任务奖励、赠装及装甲冲击、亮出你的剑等强化的干扰。",
+    "会改变出装的英雄专属干扰另行排除（只用于三件套和命运之武器）：卢锡安的珠光护手、珠光手镯、易损、大腕；德莱文、凯特琳的珠光护手、珠光手镯；卡莎的虚幻武器、小蜜蜂！！！；提莫的虚幻武器；特朗德尔的地形专家（只用于命运之武器）；嘉文四世的坦克引擎；布兰德的冰寒；杰斯的珠光护手。",
+    "命运之武器取首件传说装备参考。从至少 1,000 局且占该流派持有者至少 2% 的装备中（个别经核对的装备放宽到 1%），每位英雄列出最多三件，显示胜率及与该英雄总体胜率之差。",
+    "海克斯稀有度与 16.24 游戏资料核对一致。"
+   ],
+   "patch": "16.24",
+   "path": "patches/16.24/normal",
+   "regions": [
+    "联盟三区",
+    "联盟二区",
+    "艾欧尼亚",
+    "黑色玫瑰",
+    "联盟一区",
+    "联盟四区",
+    "联盟五区"
+   ],
+   "schema_version": 1,
+   "seq": 26,
+   "snapshot_at": "2026-12-11T09:00:00+08:00",
+   "window": {
+    "end_exclusive": "2026-12-11T09:00:00+08:00",
+    "periods": null,
+    "start": "2026-12-10T05:28:51.401000+08:00",
+    "time_field": "北京时间，以开局及结束时间限定。"
+   }
+  },
+  {
    "bands": true,
    "files": {
     "augments.json": {
@@ -933,7 +1035,7 @@
    }
   }
  ],
- "latest": "patches/16.23/normal",
- "latest_seq": 25,
+ "latest": "patches/16.24/normal",
+ "latest_seq": 26,
  "schema_version": 1
 }
