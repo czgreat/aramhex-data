@@ -8,123 +8,123 @@
      "size": 14973
     },
     "bands/casual/hero_augments.json": {
-     "sha256": "b4be8f7bc13a72d7f30c218f77ff045e105847e48889f6ca22b38e9ef1ce1419",
-     "size": 2475709
+     "sha256": "e1da9c67c3375390faf5a5487020cbb435eb0762310bcfd20613c0231ca84c55",
+     "size": 2519428
     },
     "bands/casual/hero_spells.json": {
-     "sha256": "5e1a981b7687b5ccf41dfaeb110c7f88cd776564bb631ce0867e05593ca09475",
-     "size": 443120
+     "sha256": "e1adf99f20e4ddabfd82f8a4ec2be6539ee404eac10cbcbb0bc18cc46d48e190",
+     "size": 454394
     },
     "bands/casual/heroes.json": {
-     "sha256": "41c17f873ab4061a8b36e220bb066474606b5ada73fe44f1cd6b85be195ca017",
-     "size": 32125
+     "sha256": "bc06229bc6f7a193c5cd5f492c93784c432db92d74bf43bdcf7e43ee083bd4b4",
+     "size": 32213
     },
     "bands/high/hero_augments.json": {
-     "sha256": "8db09b7963349935dba731b456c363cea64f14fc27e5da2f17d11bf1e825afb0",
-     "size": 2350422
+     "sha256": "0df8f65a61c6e354962a5ce45b112bac648ed2cf2b239e7e02aabb28183b4866",
+     "size": 2375259
     },
     "bands/high/hero_spells.json": {
-     "sha256": "07d6298f76080001e7d53850e570bc7d03e80e1d320369de5c49a73d62edff1d",
-     "size": 278786
+     "sha256": "582ad5a837d7d87ef70b98d1e095872007ce3525a5b09d64dfa720b3acb86cdd",
+     "size": 307441
     },
     "bands/high/heroes.json": {
-     "sha256": "083ea54630eb0fd2a4f1497fb2775c9467e722f403520c9f0db6805cf24e1de2",
-     "size": 31876
+     "sha256": "e5484e887844c6d610a8362845947346c2e9627fb34070627ecc1eb38290115b",
+     "size": 31948
     },
     "bands/mid/hero_augments.json": {
-     "sha256": "6bbd8b6f1c2d55bf454ff90437a74eaa19f95042c19c22668990903863964929",
-     "size": 2452432
+     "sha256": "ac7706b98857770ed7a98dc8b57c3a8c569a1bd0770f77f681d958a3d899fdbd",
+     "size": 2492505
     },
     "bands/mid/hero_spells.json": {
-     "sha256": "2131a98c078444aa222149e7afad277b500e20ce4cd068d434f0b01cc7233dac",
-     "size": 391486
+     "sha256": "d3750c37f797d29dd83d32514685f47f4ad48bdbeedf1c6f68999ed568dea87d",
+     "size": 411497
     },
     "bands/mid/heroes.json": {
-     "sha256": "d6efb4033086d060ce49663f9f955b7dbc3769886771d8f7c7b324c8c40058eb",
-     "size": 32096
+     "sha256": "53cbfd440af3548dc437d1ff79e3c10cbe4ac15a8b737a8cc13067615b1b27b2",
+     "size": 32173
     },
     "bands/top/hero_augments.json": {
-     "sha256": "8db09b7963349935dba731b456c363cea64f14fc27e5da2f17d11bf1e825afb0",
-     "size": 2350422
+     "sha256": "0df8f65a61c6e354962a5ce45b112bac648ed2cf2b239e7e02aabb28183b4866",
+     "size": 2375259
     },
     "bands/top/hero_spells.json": {
-     "sha256": "07d6298f76080001e7d53850e570bc7d03e80e1d320369de5c49a73d62edff1d",
-     "size": 278786
+     "sha256": "582ad5a837d7d87ef70b98d1e095872007ce3525a5b09d64dfa720b3acb86cdd",
+     "size": 307441
     },
     "bands/top/heroes.json": {
-     "sha256": "083ea54630eb0fd2a4f1497fb2775c9467e722f403520c9f0db6805cf24e1de2",
-     "size": 31876
+     "sha256": "e5484e887844c6d610a8362845947346c2e9627fb34070627ecc1eb38290115b",
+     "size": 31948
     },
     "core_builds.json": {
-     "sha256": "8cc5673642fe53a213810b02d8cbc6fa8f042880bd30c6ad0ac509e66aa3cb36",
-     "size": 94401
+     "sha256": "4daaa2039d091f1b1f17f4e85d460e9c536036b64dd208444f1f6a6f6579c483",
+     "size": 95108
     },
     "equipment_heroes.json": {
-     "sha256": "ea1efb381849d1c3fac0790a1178f359ae8ef75152f2556ff1b19a73383a470e",
-     "size": 16903
+     "sha256": "92a5c4bf8af395b4f60de20b651df5c232f13106454a0c858e2fc230d51e6224",
+     "size": 16956
     },
     "equipment_recommendation_heroes.json": {
-     "sha256": "def7688608313b85b55b72ae4020bb7d0d1021938fd12d7379f931a815a6ac42",
-     "size": 16822
+     "sha256": "33ff3e6ca0dbad3ae165a5ab55fc0ebf42df6ae42d73901188392b63c9dcc9c9",
+     "size": 16911
     },
     "hero_augment_items.json": {
-     "sha256": "e70badde567108c3d67f1afef42613e028b1e66685428cb044704e801a4520c2",
-     "size": 147379
+     "sha256": "d0a87db0e17af2021dcc283271b8f0ecc3d9bc14419aa6f80bee1de6a5e7653f",
+     "size": 153513
     },
     "hero_augments.json": {
-     "sha256": "2c7562e5ed9e684ca264a19652646f4555b868fdfd7d00a7884692909e14072b",
-     "size": 2541942
+     "sha256": "b546b17bd46e1a325b61ed0ef63acc4b884305e724269aa8fbefab5d52b19486",
+     "size": 2591274
     },
     "hero_item_holdings.json": {
-     "sha256": "8623314b4201bc51036a4010144b4160634fcf38eb4401f8ae9d97c432262f33",
-     "size": 3268918
+     "sha256": "c398713428c3a7bdf33354bbc552502f63fb0b47d78f2a62b37c6e8e2d67a3c0",
+     "size": 3292354
     },
     "hero_item_recommendations.json": {
-     "sha256": "190a604e72266333e4e6ccd560290a67c0f9282288a26947707f7c13a9dab77c",
-     "size": 1813836
+     "sha256": "4c5fb0e796509dbb2185c6959d5f3af2b23023cbb0d3b37de87b385c8331bb27",
+     "size": 1828545
     },
     "hero_items.json": {
-     "sha256": "190a604e72266333e4e6ccd560290a67c0f9282288a26947707f7c13a9dab77c",
-     "size": 1813836
+     "sha256": "4c5fb0e796509dbb2185c6959d5f3af2b23023cbb0d3b37de87b385c8331bb27",
+     "size": 1828545
     },
     "hero_items_raw.json": {
-     "sha256": "0bbfb31eb0b5e98e727f35004dfccfa13069e81b18be64003579d47601824f65",
-     "size": 1823160
+     "sha256": "39eb20443b057e87de7111ed211b6dd54eedff2e4f0f79731926fa72d158d235",
+     "size": 1836291
     },
     "hero_spells.json": {
-     "sha256": "7d87022b0000f4cab9c28b79de7e7b7bfb2f5a3ed5377a29ec24759b5b0ff5b1",
-     "size": 459083
+     "sha256": "88b44592db09c7e46ab9b254a2aeda516b018d09425ac78bb9ec0e8fa0944b1f",
+     "size": 466327
     },
     "heroes.json": {
-     "sha256": "67d984002e629d00e11385e0242cdd78befeb2096378948effb0eb685d63fdf1",
-     "size": 32258
+     "sha256": "11a54ce4b25eff24039a1e39e9b54304477eb8ee5f050ab150c92a9c138882ad",
+     "size": 32327
     },
     "item_metadata.json": {
      "sha256": "c80d2ab69e70e5b69b209903c1fabe277209bf0df7de741ff21344d8ed6861af",
      "size": 60862
     },
     "meta.json": {
-     "sha256": "8aa4476851b2963de5213af1f14cdeb2a7b21d0e905319726df85c183c6056f7",
-     "size": 11695
+     "sha256": "88f77d472ed2f739b71e5b00300f34c2a8422a9615a18abe23d44efd673488d9",
+     "size": 11642
     }
    },
    "label": "16.24 版本 · 常规",
-   "matches": 38433308,
+   "matches": 64451257,
    "matches_detail": {
-    "collected": 39941811,
-    "excluded": 1508503,
-    "valid": 38433308,
+    "collected": 66948699,
+    "excluded": 2497442,
+    "valid": 64451257,
     "validity_rule": "对局时长240至14400秒、截止前正常结束（GameComplete）、非私人对局；10名不同真人、无电脑、两队各5人且队内胜负一致，共5胜5负；数据不全的对局不计"
    },
    "mode": "normal",
    "mode_label": "常规",
    "mode_rule": "常规规则。",
    "notes": [
-    "16.24 常规，包含热修前后五个构建。北京时间 12 月 10 日 05:28 起开局，12 月 18 日 01:00 前结束。",
-    "英雄、英雄与海克斯组合、召唤师技能按 12 月 17 日零点评分分为全体、娱乐、中分、前 5%。缺少评分或近 30 天有效对局不足 31 局的玩家仅计入全体。",
+    "16.24 常规，包含热修前后五个构建。北京时间 12 月 10 日 05:28 起开局，截至 12 月 23 日。",
+    "英雄、英雄与海克斯组合、召唤师技能按 12 月 19 日评分分为全体、娱乐、中分、前 5%。缺少评分或近 30 天有效对局不足 31 局的玩家仅计入全体。",
     "常出装备、装备持有及命运之武器使用全体样本。三件套按前三件传说装备的记录顺序统计，优先前 5%，样本不足的部分英雄整组使用全体。",
     "三件套每条至少 1,000 局，最多三条。自动路线占比至少 2%，按 Wilson 胜率下界排序。部分路线参考往期选择，可低于 2%，仅计本期样本。特朗德尔三件套保留地形专家，命运之武器排除。",
-    "命运之武器参考首条传说装备记录。自动选项至少 2,500 局，部分往期推荐至少 1,000 局。装备资料一致，与 16.23 同口径胜率相差不足 2 个百分点。按本期胜率排序，胜率差以本期英雄总体为基准。",
+    "命运之武器参考首条传说装备记录。自动选项至少 2,500 局，部分往期推荐至少 1,000 局。装备资料一致，与 16.23 同口径胜率相差不足 2 个百分点，瑞兹的时光之杖样本充足，单独保留。按本期胜率排序，胜率差以本期英雄总体为基准。",
     "佛耶戈三件套按推荐顺序展示，胜率和占比按装备组合统计。暂无命运之武器推荐。"
    ],
    "patch": "16.24",
@@ -139,10 +139,10 @@
     "联盟五区"
    ],
    "schema_version": 1,
-   "seq": 28,
-   "snapshot_at": "2026-12-18T01:00:00+08:00",
+   "seq": 29,
+   "snapshot_at": "2026-12-23T11:00:00+08:00",
    "window": {
-    "end_exclusive": "2026-12-18T01:00:00+08:00",
+    "end_exclusive": "2026-12-23T11:00:00+08:00",
     "periods": null,
     "start": "2026-12-10T05:28:51.401+08:00",
     "time_field": "按北京时间统计开局及结束时间。"
@@ -1082,6 +1082,6 @@
   }
  ],
  "latest": "patches/16.24/normal",
- "latest_seq": 28,
+ "latest_seq": 29,
  "schema_version": 1
 }

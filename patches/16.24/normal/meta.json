@@ -3,24 +3,24 @@
  "bands": {
   "bands": {
    "casual": {
-    "hero_participations": 180115905,
+    "hero_participations": 299583728,
     "label": "娱乐",
     "max_score_exclusive": 1600
    },
    "high": {
-    "hero_participations": 28720736,
+    "hero_participations": 48044675,
     "label": "前5%",
     "min_score": 2400
    },
    "mid": {
-    "hero_participations": 143792144,
+    "hero_participations": 239685275,
     "label": "中分",
     "max_score_exclusive": 2400,
     "min_score": 1600
    },
    "top": {
     "alias_of": "high",
-    "hero_participations": 28720736
+    "hero_participations": 48044675
    }
   },
   "independently_strength_validated": false,
@@ -28,8 +28,8 @@
   "minimum_30day_games": 31,
   "note": "分段按玩家所在区的冻结显示分，不是官方段位；只计该段玩家自己的出场。",
   "retrospective_buckets": true,
-  "score_as_of": "2026-12-17T00:00:00+08:00",
-  "unsegmented_participations": 31704295
+  "score_as_of": "2026-12-19T22:00:00+08:00",
+  "unsegmented_participations": 57198892
  },
  "builds": [
   "16.24.845.8005",
@@ -43,7 +43,6 @@
   "core": {
    "all_fallback_heroes": [
     "6",
-    "19",
     "33",
     "44",
     "83",
@@ -67,13 +66,17 @@
     "23",
     "33",
     "48",
+    "62",
+    "82",
+    "105",
+    "142",
     "201",
     "234",
     "240",
     "420"
    ],
    "default_band": "high",
-   "end_exclusive": "2026-12-18T01:00:00+08:00",
+   "end_exclusive": "2026-12-23T11:00:00+08:00",
    "excluded_heroes": [],
    "extra_exclusion_heroes": {
     "119": [
@@ -126,22 +129,11 @@
     "16.24.848.5056"
    ],
    "curated_small_items": {
-    "267": [
-     "6617",
-     "4005"
-    ],
-    "432": [
-     "4646",
-     "3153"
-    ],
     "497": [
      "6665"
-    ],
-    "53": [
-     "3119"
     ]
    },
-   "end_exclusive": "2026-12-18T01:00:00+08:00",
+   "end_exclusive": "2026-12-23T11:00:00+08:00",
    "excluded_coexisting_augment_ids": [
     1134,
     1152,
@@ -194,7 +186,7 @@
     "16.24.847.6386",
     "16.24.848.5056"
    ],
-   "end_exclusive": "2026-12-18T01:00:00+08:00",
+   "end_exclusive": "2026-12-23T11:00:00+08:00",
    "files": [
     "equipment_heroes.json",
     "equipment_recommendation_heroes.json",
@@ -249,14 +241,14 @@
   "minimum_duration_s": 300,
   "raw_ids_preserved": true,
   "recommendation_denominator": "equipment_recommendation_heroes.json",
-  "recommendation_participations": 257798952,
+  "recommendation_participations": 432543531,
   "recommendation_table": "hero_item_recommendations.json",
   "tables": {
    "hero_item_holdings.json": "全部装备（原始ID）",
    "hero_items.json": "排除装备干扰后的普通成装统计",
    "hero_items_raw.json": "原口径成装持有审计"
   },
-  "valid_matches": 38374450
+  "valid_matches": 64353571
  },
  "excluded_augments": {
   "1337": "任务完成后替换成其他强化，结算持有有偏差",
@@ -264,42 +256,42 @@
  },
  "files": {
   "augments.json": "51c487b33dda8e59954720df759a968465291a90149a1f898fe99ac88e111a78",
-  "bands/casual/hero_augments.csv": "f866d9e18cec646a3990e2a7a9386dd85439b6073ec9985abe4db701c5dcad8c",
-  "bands/casual/hero_augments.json": "b4be8f7bc13a72d7f30c218f77ff045e105847e48889f6ca22b38e9ef1ce1419",
-  "bands/casual/hero_spells.json": "5e1a981b7687b5ccf41dfaeb110c7f88cd776564bb631ce0867e05593ca09475",
-  "bands/casual/heroes.csv": "b7778cf895485e584bff37882c105e760fcb71a41e9665819c1e425093657dfd",
-  "bands/casual/heroes.json": "41c17f873ab4061a8b36e220bb066474606b5ada73fe44f1cd6b85be195ca017",
-  "bands/high/hero_augments.csv": "bffb2ad167b57b2f0da8a91041d84aa54cfc7bee5f6671d21aa4c68665ea310a",
-  "bands/high/hero_augments.json": "8db09b7963349935dba731b456c363cea64f14fc27e5da2f17d11bf1e825afb0",
-  "bands/high/hero_spells.json": "07d6298f76080001e7d53850e570bc7d03e80e1d320369de5c49a73d62edff1d",
-  "bands/high/heroes.csv": "0e44098372c2e03941510f73733bc7b0ad3d7e1cb73c892322cc1826e021bfe3",
-  "bands/high/heroes.json": "083ea54630eb0fd2a4f1497fb2775c9467e722f403520c9f0db6805cf24e1de2",
-  "bands/mid/hero_augments.csv": "b8f19dc78b76e49e991491f997c9472acab71d49986c87d5269685fe13a33c0b",
-  "bands/mid/hero_augments.json": "6bbd8b6f1c2d55bf454ff90437a74eaa19f95042c19c22668990903863964929",
-  "bands/mid/hero_spells.json": "2131a98c078444aa222149e7afad277b500e20ce4cd068d434f0b01cc7233dac",
-  "bands/mid/heroes.csv": "5a3484a700b3000e3cea0cf5a14ddfe3100c3dbce4cc47c10c2edadb4e1e6c1f",
-  "bands/mid/heroes.json": "d6efb4033086d060ce49663f9f955b7dbc3769886771d8f7c7b324c8c40058eb",
-  "bands/top/hero_augments.csv": "bffb2ad167b57b2f0da8a91041d84aa54cfc7bee5f6671d21aa4c68665ea310a",
-  "bands/top/hero_augments.json": "8db09b7963349935dba731b456c363cea64f14fc27e5da2f17d11bf1e825afb0",
-  "bands/top/hero_spells.json": "07d6298f76080001e7d53850e570bc7d03e80e1d320369de5c49a73d62edff1d",
-  "bands/top/heroes.csv": "0e44098372c2e03941510f73733bc7b0ad3d7e1cb73c892322cc1826e021bfe3",
-  "bands/top/heroes.json": "083ea54630eb0fd2a4f1497fb2775c9467e722f403520c9f0db6805cf24e1de2",
-  "core_builds.json": "8cc5673642fe53a213810b02d8cbc6fa8f042880bd30c6ad0ac509e66aa3cb36",
-  "equipment_heroes.json": "ea1efb381849d1c3fac0790a1178f359ae8ef75152f2556ff1b19a73383a470e",
-  "equipment_recommendation_heroes.json": "def7688608313b85b55b72ae4020bb7d0d1021938fd12d7379f931a815a6ac42",
-  "hero_augment_items.json": "e70badde567108c3d67f1afef42613e028b1e66685428cb044704e801a4520c2",
-  "hero_augments.csv": "94c1dc83af6e2cbc645a72af151ac689b115a155d1b3b3c1448775025089d9aa",
-  "hero_augments.json": "2c7562e5ed9e684ca264a19652646f4555b868fdfd7d00a7884692909e14072b",
-  "hero_item_holdings.json": "8623314b4201bc51036a4010144b4160634fcf38eb4401f8ae9d97c432262f33",
-  "hero_item_recommendations.json": "190a604e72266333e4e6ccd560290a67c0f9282288a26947707f7c13a9dab77c",
-  "hero_items.json": "190a604e72266333e4e6ccd560290a67c0f9282288a26947707f7c13a9dab77c",
-  "hero_items_raw.json": "0bbfb31eb0b5e98e727f35004dfccfa13069e81b18be64003579d47601824f65",
-  "hero_spells.json": "7d87022b0000f4cab9c28b79de7e7b7bfb2f5a3ed5377a29ec24759b5b0ff5b1",
-  "heroes.csv": "e3811851762e9fb1ed9acb2d1e986ec22d7cbfcb7c6d22f5a22d3ebef3754d78",
-  "heroes.json": "67d984002e629d00e11385e0242cdd78befeb2096378948effb0eb685d63fdf1",
+  "bands/casual/hero_augments.csv": "ccca3e60a4187705de96bef4720dba6f8dddd185531e04a73485abda9259c438",
+  "bands/casual/hero_augments.json": "e1da9c67c3375390faf5a5487020cbb435eb0762310bcfd20613c0231ca84c55",
+  "bands/casual/hero_spells.json": "e1adf99f20e4ddabfd82f8a4ec2be6539ee404eac10cbcbb0bc18cc46d48e190",
+  "bands/casual/heroes.csv": "7caaaf11c3ab24ff1d65e18576414677c18ddc0f60186a4894f4949417b16aef",
+  "bands/casual/heroes.json": "bc06229bc6f7a193c5cd5f492c93784c432db92d74bf43bdcf7e43ee083bd4b4",
+  "bands/high/hero_augments.csv": "6ff51d2d4d5737fa49cb9d5355da01b105c2a45906ba0dc0bb33a447d8e4fe76",
+  "bands/high/hero_augments.json": "0df8f65a61c6e354962a5ce45b112bac648ed2cf2b239e7e02aabb28183b4866",
+  "bands/high/hero_spells.json": "582ad5a837d7d87ef70b98d1e095872007ce3525a5b09d64dfa720b3acb86cdd",
+  "bands/high/heroes.csv": "2e0eb3f2ce5d56af4f55644a8a7c899aa1222b16e47fbf8d91e1f3da688f71fd",
+  "bands/high/heroes.json": "e5484e887844c6d610a8362845947346c2e9627fb34070627ecc1eb38290115b",
+  "bands/mid/hero_augments.csv": "9a79e623da490c45615de540fe59b66122e406ab37e3a4c2aede79883cdf773c",
+  "bands/mid/hero_augments.json": "ac7706b98857770ed7a98dc8b57c3a8c569a1bd0770f77f681d958a3d899fdbd",
+  "bands/mid/hero_spells.json": "d3750c37f797d29dd83d32514685f47f4ad48bdbeedf1c6f68999ed568dea87d",
+  "bands/mid/heroes.csv": "35761e40061067137678709103a5aea62fe8e5847c10a2041ef3c5f3a2bb43f4",
+  "bands/mid/heroes.json": "53cbfd440af3548dc437d1ff79e3c10cbe4ac15a8b737a8cc13067615b1b27b2",
+  "bands/top/hero_augments.csv": "6ff51d2d4d5737fa49cb9d5355da01b105c2a45906ba0dc0bb33a447d8e4fe76",
+  "bands/top/hero_augments.json": "0df8f65a61c6e354962a5ce45b112bac648ed2cf2b239e7e02aabb28183b4866",
+  "bands/top/hero_spells.json": "582ad5a837d7d87ef70b98d1e095872007ce3525a5b09d64dfa720b3acb86cdd",
+  "bands/top/heroes.csv": "2e0eb3f2ce5d56af4f55644a8a7c899aa1222b16e47fbf8d91e1f3da688f71fd",
+  "bands/top/heroes.json": "e5484e887844c6d610a8362845947346c2e9627fb34070627ecc1eb38290115b",
+  "core_builds.json": "4daaa2039d091f1b1f17f4e85d460e9c536036b64dd208444f1f6a6f6579c483",
+  "equipment_heroes.json": "92a5c4bf8af395b4f60de20b651df5c232f13106454a0c858e2fc230d51e6224",
+  "equipment_recommendation_heroes.json": "33ff3e6ca0dbad3ae165a5ab55fc0ebf42df6ae42d73901188392b63c9dcc9c9",
+  "hero_augment_items.json": "d0a87db0e17af2021dcc283271b8f0ecc3d9bc14419aa6f80bee1de6a5e7653f",
+  "hero_augments.csv": "7baa4ca4b1c246877b16791871f8cd2ca0f64b7e81e86368c11b96ca0a981cdd",
+  "hero_augments.json": "b546b17bd46e1a325b61ed0ef63acc4b884305e724269aa8fbefab5d52b19486",
+  "hero_item_holdings.json": "c398713428c3a7bdf33354bbc552502f63fb0b47d78f2a62b37c6e8e2d67a3c0",
+  "hero_item_recommendations.json": "4c5fb0e796509dbb2185c6959d5f3af2b23023cbb0d3b37de87b385c8331bb27",
+  "hero_items.json": "4c5fb0e796509dbb2185c6959d5f3af2b23023cbb0d3b37de87b385c8331bb27",
+  "hero_items_raw.json": "39eb20443b057e87de7111ed211b6dd54eedff2e4f0f79731926fa72d158d235",
+  "hero_spells.json": "88b44592db09c7e46ab9b254a2aeda516b018d09425ac78bb9ec0e8fa0944b1f",
+  "heroes.csv": "7741c7ea2cd48483ec4f40b24ddbc7cd1e35b08b1b1c06dd69b5899577978253",
+  "heroes.json": "11a54ce4b25eff24039a1e39e9b54304477eb8ee5f050ab150c92a9c138882ad",
   "item_metadata.json": "c80d2ab69e70e5b69b209903c1fabe277209bf0df7de741ff21344d8ed6861af"
  },
- "hero_participations": 384333080,
+ "hero_participations": 644512570,
  "heroes": 173,
  "label": "16.24 版本 · 常规",
  "license": "CC BY-NC 4.0",
@@ -308,26 +300,26 @@
   "对局时长240至14400秒、截止前正常结束（GameComplete）、非私人对局；10名不同真人、无电脑、两队各5人且队内胜负一致，共5胜5负；数据不全的对局不计。",
   "海克斯按结算六槽持有、同人同ID去重；原始胜率与持有存在相关关系，不代表因果。",
   "各区直接合并，不加权；少于3000人次标记low_sample，保留原始计数。",
-  "全部对局按2026-12-17T00:00:00+08:00冻结评分回溯分段，不是每场对局当时的评分。",
+  "全部对局按2026-12-19T22:00:00+08:00冻结评分回溯分段，不是每场对局当时的评分。",
   "装备使用至少300秒的独立分母；结算六格同人同ID去重，保留原始升级ID。",
   "命运之武器用首条传说装备作参考；每位英雄从达标装备中列出最多三件，显示胜率及与该英雄总体胜率之差。"
  ],
  "low_sample_threshold": 3000,
  "matches": {
-  "collected": 39941811,
-  "excluded": 1508503,
-  "valid": 38433308,
+  "collected": 66948699,
+  "excluded": 2497442,
+  "valid": 64451257,
   "validity_rule": "对局时长240至14400秒、截止前正常结束（GameComplete）、非私人对局；10名不同真人、无电脑、两队各5人且队内胜负一致，共5胜5负；数据不全的对局不计"
  },
  "mode": "normal",
  "mode_label": "常规",
  "mode_rule": "常规规则。",
  "notes": [
-  "16.24 常规，包含热修前后五个构建。北京时间 12 月 10 日 05:28 起开局，12 月 18 日 01:00 前结束。",
-  "英雄、英雄与海克斯组合、召唤师技能按 12 月 17 日零点评分分为全体、娱乐、中分、前 5%。缺少评分或近 30 天有效对局不足 31 局的玩家仅计入全体。",
+  "16.24 常规，包含热修前后五个构建。北京时间 12 月 10 日 05:28 起开局，截至 12 月 23 日。",
+  "英雄、英雄与海克斯组合、召唤师技能按 12 月 19 日评分分为全体、娱乐、中分、前 5%。缺少评分或近 30 天有效对局不足 31 局的玩家仅计入全体。",
   "常出装备、装备持有及命运之武器使用全体样本。三件套按前三件传说装备的记录顺序统计，优先前 5%，样本不足的部分英雄整组使用全体。",
   "三件套每条至少 1,000 局，最多三条。自动路线占比至少 2%，按 Wilson 胜率下界排序。部分路线参考往期选择，可低于 2%，仅计本期样本。特朗德尔三件套保留地形专家，命运之武器排除。",
-  "命运之武器参考首条传说装备记录。自动选项至少 2,500 局，部分往期推荐至少 1,000 局。装备资料一致，与 16.23 同口径胜率相差不足 2 个百分点。按本期胜率排序，胜率差以本期英雄总体为基准。",
+  "命运之武器参考首条传说装备记录。自动选项至少 2,500 局，部分往期推荐至少 1,000 局。装备资料一致，与 16.23 同口径胜率相差不足 2 个百分点，瑞兹的时光之杖样本充足，单独保留。按本期胜率排序，胜率差以本期英雄总体为基准。",
   "佛耶戈三件套按推荐顺序展示，胜率和占比按装备组合统计。暂无命运之武器推荐。"
  ],
  "patch": "16.24",
@@ -347,9 +339,9 @@
  ],
  "regions_combined": true,
  "schema_version": 1,
- "snapshot_at": "2026-12-18T01:00:00+08:00",
+ "snapshot_at": "2026-12-23T11:00:00+08:00",
  "window": {
-  "end_exclusive": "2026-12-18T01:00:00+08:00",
+  "end_exclusive": "2026-12-23T11:00:00+08:00",
   "periods": null,
   "start": "2026-12-10T05:28:51.401+08:00",
   "time_field": "按北京时间统计开局及结束时间。"
